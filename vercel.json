@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/how-many-days-a-week-should-you-train",
+      "destination": "/notes/how-many-days-a-week-should-you-train",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-adjust-training-during-a-high-stress-week",
       "destination": "/notes/how-to-adjust-training-during-a-high-stress-week",
       "permanent": true
