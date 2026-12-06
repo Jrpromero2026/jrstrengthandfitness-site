@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/what-a-training-assessment-should-tell-you",
+      "destination": "/notes/what-a-training-assessment-should-tell-you",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-turn-an-assessment-into-programming-decisions",
       "destination": "/notes/how-to-turn-an-assessment-into-programming-decisions",
       "permanent": true
