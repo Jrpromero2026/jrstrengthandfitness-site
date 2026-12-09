@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/strength-training-around-practices-and-games",
+      "destination": "/notes/strength-training-around-practices-and-games",
+      "permanent": true
+    },
+    {
       "source": "/blog/what-a-training-assessment-should-tell-you",
       "destination": "/notes/what-a-training-assessment-should-tell-you",
       "permanent": true
