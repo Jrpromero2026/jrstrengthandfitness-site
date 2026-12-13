@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/the-minimum-training-plan-you-can-maintain",
+      "destination": "/notes/the-minimum-training-plan-you-can-maintain",
+      "permanent": true
+    },
+    {
       "source": "/blog/strength-training-around-practices-and-games",
       "destination": "/notes/strength-training-around-practices-and-games",
       "permanent": true
