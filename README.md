@@ -33,7 +33,18 @@ download. PDFs are in `public/resources/`, page images in `public/assets/resourc
 (`kit_form`); until it's filled in, requests are emailed to JR through FormSubmit and the visitor still gets the download.
 The Kit setup steps are at the top of `src/resources.py`. A matching resource box appears at the end of its article.
 
+## Meal prep calculator (/meal-prep-calculator)
+
+A free, public calculator: raw and cooked weight plus a number of portions gives the weight of one portion, and
+calories and macros once the food's nutrition is typed in. Nothing is saved or sent anywhere. The page is in
+`src/mealprep.py`. The arithmetic is not: `public/assets/meal-prep-engine.js` is built from the same package the
+JR Strength app runs. To rebuild it, in the `built-for-her` repository (TRAINCND branch) run
+`node scripts/build-meal-prep-web.mjs <this repo>/public/assets/meal-prep-engine.js`, then commit the file here.
+
 ## Build locally
+On Windows, run the build as `PYTHONUTF8=1 python src/build.py`. Without it, `llms.txt` is written in the wrong
+encoding. If the build rewrites images you did not change, leave them out of the commit.
+
     pip install pillow
     python3 src/build.py
 

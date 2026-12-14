@@ -18,6 +18,7 @@ import layout as L  # noqa: E402
 import examprep as XP  # noqa: E402
 import resources as RS  # noqa: E402
 import links as LK  # noqa: E402
+import mealprep as MP  # noqa: E402
 from PIL import Image, ImageDraw, ImageFilter  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -151,6 +152,7 @@ REDIRECTS = [
     ("/review/timberhill", RV.GOOGLE_REVIEW["timberhill"]), ("/review/g3", RV.GOOGLE_REVIEW["g3"]),
 ]
 PAGES += RS.PAGES
+PAGES += MP.PAGES
 
 
 # Share cards for the pages people send most (Oct 17 2026). Same design as the article cards.

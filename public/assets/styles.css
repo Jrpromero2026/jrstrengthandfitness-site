@@ -1044,3 +1044,21 @@ input[type=checkbox]:focus-visible, input[type=radio]:focus-visible { outline: 2
   .rs-box-img { max-width: 160px; }
   .rs-sample { margin: 0 auto; }
 }
+
+/* ---- Meal prep calculator (/meal-prep-calculator) ---- */
+.mp-food { display: flex; flex-direction: column; gap: 20px; padding-bottom: 28px; border-bottom: 1px solid #E2E2E2; }
+.mp-row { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.mp-nut summary { cursor: pointer; font-weight: 600; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; min-height: 44px; display: flex; align-items: center; gap: 10px; }
+.mp-nut summary::before { content: "+"; color: var(--red); font-size: 20px; font-weight: 700; }
+.mp-nut[open] summary::before { content: "\2212"; }
+.mp-nut summary::-webkit-details-marker { display: none; }
+.mp-out { padding: 18px 20px; background: #F6F6F6; border-left: 3px solid var(--red); }
+.mp-out p { margin: 0; }
+.mp-out p + p { margin-top: 8px; }
+.mp-big { font-size: 20px; color: #121212; }
+.mp-big strong { font-weight: 800; font-size: 30px; letter-spacing: 0.01em; }
+.mp-sub, .mp-note { font-size: 15px; color: #555; }
+.mp-mac { font-size: 17px; color: #121212; }
+.mp-mac span { color: #666; }
+.mp-remove { align-self: flex-start; background: none; border: 0; padding: 0; min-height: 44px; font: inherit; font-size: 14px; color: #555; text-decoration: underline; cursor: pointer; }
+.mp-remove[hidden], .mp-food [hidden] { display: none; }
