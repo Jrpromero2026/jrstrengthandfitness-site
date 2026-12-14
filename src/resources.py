@@ -149,6 +149,23 @@ def _card(r):
 </a>"""
 
 
+# Free tools that run on the page: no email, no download. A card without a cover image.
+TOOLS = [
+    dict(href="/meal-prep-calculator", kicker="Calculator · nothing saved", title="Meal Prep Calculator",
+         card="Weigh what you cooked, say how many portions, and get the weight, calories and macros of one portion.",
+         cta="Open the calculator"),
+]
+TOOLS_LANE = '<div class="rs-lane"><span class="eyebrow">Free tools</span><div class="rs-grid">' + "".join(
+    f"""<a class="rs-card rs-tool" href="{t['href']}">
+<span class="rs-body">
+<span class="rs-k">{t['kicker']}</span>
+<span class="h-cell">{t['title']}</span>
+<span class="rs-d">{t['card']}</span>
+<span class="link-u">{t['cta']} →</span>
+</span>
+</a>""" for t in TOOLS) + "</div></div>"
+
+
 def hub_body():
     lanes = ""
     for key, label in LANES:
@@ -161,7 +178,7 @@ def hub_body():
              "Worksheets I use with clients and coaches. Each one solves one problem and needs a pen and your own records. "
              "No purchase needed, and requesting one doesn't sign you up for anything else unless you tick the newsletter box.",
              short=True, size="h-display")
-        + sec("light", lanes)
+        + sec("light", lanes + TOOLS_LANE)
     )
 
 

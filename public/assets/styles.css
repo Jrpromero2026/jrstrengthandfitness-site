@@ -1062,3 +1062,4 @@ input[type=checkbox]:focus-visible, input[type=radio]:focus-visible { outline: 2
 .mp-mac span { color: #666; }
 .mp-remove { align-self: flex-start; background: none; border: 0; padding: 0; min-height: 44px; font: inherit; font-size: 14px; color: #555; text-decoration: underline; cursor: pointer; }
 .mp-remove[hidden], .mp-food [hidden] { display: none; }
+.rs-card.rs-tool { grid-template-columns: 1fr; }
