@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/when-a-new-client-misses-their-first-two-sessions",
+      "destination": "/notes/when-a-new-client-misses-their-first-two-sessions",
+      "permanent": true
+    },
+    {
       "source": "/blog/the-minimum-training-plan-you-can-maintain",
       "destination": "/notes/the-minimum-training-plan-you-can-maintain",
       "permanent": true
