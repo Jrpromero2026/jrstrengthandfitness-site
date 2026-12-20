@@ -23,15 +23,15 @@ every research claim sourced, first-person lines limited to things JR has alread
 | 2026-12-23 | How to Judge Progress During a Difficult Month | topic-26 | how-to-judge-progress-during-a-difficult-month.md |
 | 2026-12-27 | How to Return to Training After a Long Break | topic-21 | how-to-return-to-training-after-a-long-break.md |
 | 2026-12-30 | Certified Personal Trainer: What Comes After the Exam? | topic-33 | certified-personal-trainer-what-comes-after-the-exam.md |
-| 2027-01-03 | How to Set a Realistic Physique Goal | topic-19 | not written yet |
-| 2027-01-06 | Strength Training for Young Athletes: What Parents Ask First | idea-10 | not written yet |
-| 2027-01-10 | What Changes When Fat Loss Is the Priority? | topic-20 | not written yet |
-| 2027-01-13 | How to Build Your First Coaching SOPs | topic-36 | not written yet |
-| 2027-01-17 | What You Should Track Besides Body Weight | topic-10 | not written yet |
-| 2027-01-20 | What Parents Should Look for in a Youth Strength Program | topic-38 | not written yet |
-| 2027-01-24 | What to Do When You Keep Missing Workouts | topic-24 | not written yet |
-| 2027-01-27 | Writing Programs Clients Will Actually Follow | idea-08 | not written yet |
-| 2027-01-31 | Progressive Overload: What to Progress, and When | topic-08 | not written yet |
+| 2027-01-03 | How to Set a Realistic Physique Goal | topic-19 | how-to-set-a-realistic-physique-goal.md |
+| 2027-01-06 | Strength Training for Young Athletes: What Parents Ask First | idea-10 | strength-training-for-young-athletes-what-parents-ask-first.md |
+| 2027-01-10 | What Changes When Fat Loss Is the Priority? | topic-20 | what-changes-when-fat-loss-is-the-priority.md |
+| 2027-01-13 | How to Build Your First Coaching SOPs | topic-36 | how-to-build-your-first-coaching-sops.md |
+| 2027-01-17 | What You Should Track Besides Body Weight | topic-10 | what-to-track-besides-body-weight.md |
+| 2027-01-20 | What Parents Should Look for in a Youth Strength Program | topic-38 | what-parents-should-look-for-in-a-youth-strength-program.md |
+| 2027-01-24 | What to Do When You Keep Missing Workouts | topic-24 | what-to-do-when-you-keep-missing-workouts.md |
+| 2027-01-27 | Writing Programs Clients Will Actually Follow | idea-08 | writing-programs-clients-will-actually-follow.md |
+| 2027-01-31 | Progressive Overload: What to Progress, and When | topic-08 | progressive-overload-what-to-progress-and-when.md |
 | 2027-02-03 | What New Trainers Should Document From Day One | topic-37 | not written yet |
 | 2027-02-07 | What Makes a Training Program Personalized? | topic-11 | not written yet |
 | 2027-02-10 | What an Athlete's First Training Block Should Accomplish | topic-40 | not written yet |
