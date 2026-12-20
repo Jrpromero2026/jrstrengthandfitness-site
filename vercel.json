@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/when-maintaining-your-results-is-the-right-goal",
+      "destination": "/notes/when-maintaining-your-results-is-the-right-goal",
+      "permanent": true
+    },
+    {
       "source": "/blog/when-a-new-client-misses-their-first-two-sessions",
       "destination": "/notes/when-a-new-client-misses-their-first-two-sessions",
       "permanent": true
