@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/how-to-judge-progress-during-a-difficult-month",
+      "destination": "/notes/how-to-judge-progress-during-a-difficult-month",
+      "permanent": true
+    },
+    {
       "source": "/blog/when-maintaining-your-results-is-the-right-goal",
       "destination": "/notes/when-maintaining-your-results-is-the-right-goal",
       "permanent": true
