@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/how-to-return-to-training-after-a-long-break",
+      "destination": "/notes/how-to-return-to-training-after-a-long-break",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-judge-progress-during-a-difficult-month",
       "destination": "/notes/how-to-judge-progress-during-a-difficult-month",
       "permanent": true
