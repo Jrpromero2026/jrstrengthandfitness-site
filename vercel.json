@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/certified-personal-trainer-what-comes-after-the-exam",
+      "destination": "/notes/certified-personal-trainer-what-comes-after-the-exam",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-return-to-training-after-a-long-break",
       "destination": "/notes/how-to-return-to-training-after-a-long-break",
       "permanent": true
